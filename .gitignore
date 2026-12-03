@@ -1,0 +1,16 @@
+# data asli rahasia, jangan di-upload
+data/*
+!data/sample/
+output/
+
+*.xlsx
+*.csv
+*.json
+*.parquet
+!data/sample/*
+
+*.ipynb
+!pembagian_unit.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.env
